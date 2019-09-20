@@ -79,3 +79,6 @@ Principal | Secundarias |Terciarias
 
 Diagrama de Clases
 ![Diagrama de clases proyecto 1](https://user-images.githubusercontent.com/47611671/65306360-67f5d780-db42-11e9-99dc-3c56db5fff49.png)
+
+
+Descripción de las estructuras de datos desarrolladas.  
