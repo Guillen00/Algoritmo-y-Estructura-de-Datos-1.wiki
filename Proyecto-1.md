@@ -91,4 +91,4 @@ Descripción detallada de los algoritmos desarrollados.
 
 Utilizamos logaritmos en la creación de la tabla,para esta necesitamos los datos que son ingresados en las entradas de las compuertas ,dependiendo del tipo de compuerta se realiza la operación lógica detallada al final con una imagen ,luego de hacer esto ,se obtienen las salidas las cuales se almacenan en una lista ,y estas son las entradas de las próximas compuertas conectadas a ella ,el algoritmo se repite hasta el punto donde la salida no es una entrada o donde se pone el lector de datos,para la tabla se ignora el valor de la entrada y salida pero si se consideran la cantidad de entradas para sacar las posibles combinaciones que puede tener ese circuito y sus respectivos resultados.
 
-![](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwiA_pnk-N7kAhUBNKwKHRVYDuoQjRx6BAgBEAQ&url=https%3A%2F%2Fcursos.clavijero.edu.mx%2Fcursos%2F148_ac%2Fmodulo2%2Fcontenidos%2Ftema2.1.html%3Fopc%3D0&psig=AOvVaw2rTSNntBXsZAHvPwgXwT98&ust=1569053105505312)
+![1_Compuertas_logicas_digitales](https://user-images.githubusercontent.com/47611671/65310425-844a4200-db4b-11e9-949a-02cc2b330dd6.jpg)
