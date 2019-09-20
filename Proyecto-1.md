@@ -77,18 +77,21 @@ Principal | Secundarias |Terciarias
 ^ Controlada por un botón se logra guardar las compuertas ,los nodos conectados para el momento de llamarlo de nuevo muestre todo el circuito previamente guardado
 
 
-Diagrama de Clases
+# Diagrama de Clases
 ![Diagrama de clases proyecto 1](https://user-images.githubusercontent.com/47611671/65306360-67f5d780-db42-11e9-99dc-3c56db5fff49.png)
 
 
-Descripción de las estructuras de datos desarrolladas.  
+# Descripción de las estructuras de datos desarrolladas.  
 
 Para la aplicación utilizamos varias estructuras de Datos para su desarrollo,una de ellas es las listas ,las cuales en el código utilizamos arraylist para varias funciones como almacenar entradas ,salidas ,manejo de nodos ,enlaces y trafico de datos.
 Estructura de árbol también se implementa , en el momento de crear la tabla debemos valorar el orden de las compuertas para obtener la combinación correcta ,a su misma forma manejamos coordenadas ,y datos en variables.
 El vector es similar a un array, la diferencia estriba en que un vector crece automáticamente cuando alcanza la dimensión inicial máxima. Además, proporciona métodos adicionales para añadir, eliminar elementos, e insertar elementos entre otros dos existentes, se implementa en el manejo de nodos y enlaces.
 
-Descripción detallada de los algoritmos desarrollados.
+# Descripción detallada de los algoritmos desarrollados.
 
 Utilizamos logaritmos en la creación de la tabla,para esta necesitamos los datos que son ingresados en las entradas de las compuertas ,dependiendo del tipo de compuerta se realiza la operación lógica detallada al final con una imagen ,luego de hacer esto ,se obtienen las salidas las cuales se almacenan en una lista ,y estas son las entradas de las próximas compuertas conectadas a ella ,el algoritmo se repite hasta el punto donde la salida no es una entrada o donde se pone el lector de datos,para la tabla se ignora el valor de la entrada y salida pero si se consideran la cantidad de entradas para sacar las posibles combinaciones que puede tener ese circuito y sus respectivos resultados.
 
 ![1_Compuertas_logicas_digitales](https://user-images.githubusercontent.com/47611671/65310425-844a4200-db4b-11e9-949a-02cc2b330dd6.jpg)
+
+# Problemas encontrados en forma de bugs de ​github​: 
+* Inserta imagen ,y la siguiente cambia la anterior teniendo dos imágenes iguales 
