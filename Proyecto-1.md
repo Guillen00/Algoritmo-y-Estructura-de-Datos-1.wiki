@@ -42,8 +42,8 @@ Principal | Secundarias |Terciarias
 ➔ Descomposición de cada user story en tareas.  
 
 1. * Tener una ventana principal en donde se desarrolle la aplicación 
-# Diseñar una interfase agradable para el usuario
-# Insertar todos los elementos necesarios para cada característica y función que tendrá el programa,como botones, lista,panel ,radiobotton e imagenes
+@ Diseñar una interfase agradable para el usuario
+@ Insertar todos los elementos necesarios para cada característica y función que tendrá el programa,como botones, lista,panel ,radiobotton e imagenes
  
 2. * Tener botones de la interfase para la interacción con el usuario
 # Un botón que inserte la imagen
