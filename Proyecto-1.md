@@ -82,3 +82,13 @@ Diagrama de Clases
 
 
 Descripción de las estructuras de datos desarrolladas.  
+
+Para la aplicación utilizamos varias estructuras de Datos para su desarrollo,una de ellas es las listas ,las cuales en el código utilizamos arraylist para varias funciones como almacenar entradas ,salidas ,manejo de nodos ,enlaces y trafico de datos.
+Estructura de árbol también se implementa , en el momento de crear la tabla debemos valorar el orden de las compuertas para obtener la combinación correcta ,a su misma forma manejamos coordenadas ,y datos en variables.
+El vector es similar a un array, la diferencia estriba en que un vector crece automáticamente cuando alcanza la dimensión inicial máxima. Además, proporciona métodos adicionales para añadir, eliminar elementos, e insertar elementos entre otros dos existentes, se implementa en el manejo de nodos y enlaces.
+
+Descripción detallada de los algoritmos desarrollados.
+
+Utilizamos logaritmos en la creación de la tabla,para esta necesitamos los datos que son ingresados en las entradas de las compuertas ,dependiendo del tipo de compuerta se realiza la operación lógica detallada al final con una imagen ,luego de hacer esto ,se obtienen las salidas las cuales se almacenan en una lista ,y estas son las entradas de las próximas compuertas conectadas a ella ,el algoritmo se repite hasta el punto donde la salida no es una entrada o donde se pone el lector de datos,para la tabla se ignora el valor de la entrada y salida pero si se consideran la cantidad de entradas para sacar las posibles combinaciones que puede tener ese circuito y sus respectivos resultados.
+
+![](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwiA_pnk-N7kAhUBNKwKHRVYDuoQjRx6BAgBEAQ&url=https%3A%2F%2Fcursos.clavijero.edu.mx%2Fcursos%2F148_ac%2Fmodulo2%2Fcontenidos%2Ftema2.1.html%3Fopc%3D0&psig=AOvVaw2rTSNntBXsZAHvPwgXwT98&ust=1569053105505312)
