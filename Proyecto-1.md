@@ -75,3 +75,7 @@ Principal | Secundarias |Terciarias
 
 9. * Guardar nuevo circuito creado por el usuario para usarlo en futuras situaciones
 ^ Controlada por un botón se logra guardar las compuertas ,los nodos conectados para el momento de llamarlo de nuevo muestre todo el circuito previamente guardado
+
+
+Diagrama de Clases
+![Diagrama de clases proyecto 1](https://user-images.githubusercontent.com/47611671/65306360-67f5d780-db42-11e9-99dc-3c56db5fff49.png)
