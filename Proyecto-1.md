@@ -86,6 +86,7 @@ Principal | Secundarias |Terciarias
 Para la aplicación utilizamos varias estructuras de Datos para su desarrollo,una de ellas es las listas ,las cuales en el código utilizamos arraylist para varias funciones como almacenar entradas ,salidas ,manejo de nodos ,enlaces y trafico de datos.
 Estructura de árbol también se implementa , en el momento de crear la tabla debemos valorar el orden de las compuertas para obtener la combinación correcta ,a su misma forma manejamos coordenadas ,y datos en variables.
 Utilizamos una matriz para poder añadir los datos a la tabla de la verdad ,a su vez el uso de nodos para la conexión de las compuertas y pasar el 1 o 0 que contiene el nodo,el guardar puntos sobres los cuales trabaja el mouse es otra forma de manejar las coordenadas.
+Ademas se implementa el Patrón de Diseño de Fachada ,el cual oculta el código sin dejarlo ver para el usuario.
 
 # Descripción detallada de los algoritmos desarrollados.
 
