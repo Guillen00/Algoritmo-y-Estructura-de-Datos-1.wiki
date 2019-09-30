@@ -90,8 +90,9 @@ Utilizamos una matriz para poder añadir los datos a la tabla de la verdad ,a su
 # Descripción detallada de los algoritmos desarrollados.
 
 Utilizamos logaritmos en la creación de la tabla,para esta necesitamos los datos que son ingresados en las entradas de las compuertas ,dependiendo del tipo de compuerta se realiza la operación lógica detallada al final con una imagen ,luego de hacer esto ,se obtienen las salidas las cuales se almacenan en una lista ,y estas son las entradas de las próximas compuertas conectadas a ella ,el algoritmo se repite hasta el punto donde la salida no es una entrada o donde se pone el lector de datos,para la tabla se ignora el valor de la entrada y salida pero si se consideran la cantidad de entradas para sacar las posibles combinaciones que puede tener ese circuito y sus respectivos resultados.
+
 *And: 
-Se crean las compuertas AND con dos valores de medidas y como n ,numero de entradas ,envia a una lista donde se envia a otra funcion que dibuja la compuerta con sus respectivas entradas y salidas.
+Se crean las compuertas AND con dos valores de medidas y como n ,numero de entradas ,envía a una lista donde se envía a otra funcion que dibuja la compuerta con sus respectivas entradas y salidas.
  
 *AndShape: 
 Se crean áreas para las AND a utilizar ,en la que se dibujará la compuerta
