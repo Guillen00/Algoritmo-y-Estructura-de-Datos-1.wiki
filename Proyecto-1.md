@@ -78,7 +78,7 @@ Principal | Secundarias |Terciarias
 
 
 # Diagrama de Clases
-![Diagrama de clases proyecto 1](https://user-images.githubusercontent.com/47611671/65306360-67f5d780-db42-11e9-99dc-3c56db5fff49.png)
+![diagrama 2](https://user-images.githubusercontent.com/47611671/65847188-b99a2100-e2fd-11e9-805b-88889b5c3103.png)
 
 
 # Descripción de las estructuras de datos desarrolladas.  
@@ -91,7 +91,7 @@ El vector es similar a un array, la diferencia estriba en que un vector crece au
 
 Utilizamos logaritmos en la creación de la tabla,para esta necesitamos los datos que son ingresados en las entradas de las compuertas ,dependiendo del tipo de compuerta se realiza la operación lógica detallada al final con una imagen ,luego de hacer esto ,se obtienen las salidas las cuales se almacenan en una lista ,y estas son las entradas de las próximas compuertas conectadas a ella ,el algoritmo se repite hasta el punto donde la salida no es una entrada o donde se pone el lector de datos,para la tabla se ignora el valor de la entrada y salida pero si se consideran la cantidad de entradas para sacar las posibles combinaciones que puede tener ese circuito y sus respectivos resultados.
 
-![diagrama 2](https://user-images.githubusercontent.com/47611671/65847188-b99a2100-e2fd-11e9-805b-88889b5c3103.png)
+
 
 # Problemas encontrados en forma de bugs de ​github​: 
 * Inserta imagen ,y la siguiente cambia la anterior teniendo dos imágenes iguales 
