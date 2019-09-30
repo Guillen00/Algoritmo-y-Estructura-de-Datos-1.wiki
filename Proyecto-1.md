@@ -46,10 +46,10 @@ Principal | Secundarias |Terciarias
 ^ Insertar todos los elementos necesarios para cada característica y función que tendrá el programa,como botones, lista,panel ,radiobotton e imagenes
  
 2. * Tener botones de la interfase para la interacción con el usuario
-^ Un botón que inserte la imagen
+^ Lista que selecciona la compuerta 
 ^ Un botón que muestre la ventana secundaria (Tabla de la verdad)
 ^ Un botón que guarde el circuito que se diseño y lo agregue a la lista de elementos 
-^ Radiobotton que al seleccionar se dibuje o se borre lo que el usuario quiera
+^ Radiobotton que al seleccionar se dibuje o se seleccione lo que el usuario quiera
 
 3. *  Elemento seleccionado en la lista al apretar botón ingrese imagen de la compuerta deseada
 ^ Tener una lista con elementos principales (compuertas lógicas)
@@ -85,13 +85,97 @@ Principal | Secundarias |Terciarias
 
 Para la aplicación utilizamos varias estructuras de Datos para su desarrollo,una de ellas es las listas ,las cuales en el código utilizamos arraylist para varias funciones como almacenar entradas ,salidas ,manejo de nodos ,enlaces y trafico de datos.
 Estructura de árbol también se implementa , en el momento de crear la tabla debemos valorar el orden de las compuertas para obtener la combinación correcta ,a su misma forma manejamos coordenadas ,y datos en variables.
-El vector es similar a un array, la diferencia estriba en que un vector crece automáticamente cuando alcanza la dimensión inicial máxima. Además, proporciona métodos adicionales para añadir, eliminar elementos, e insertar elementos entre otros dos existentes, se implementa en el manejo de nodos y enlaces.
+Utilizamos una matriz para poder añadir los datos a la tabla de la verdad ,a su vez el uso de nodos para la conexión de las compuertas y pasar el 1 o 0 que contiene el nodo,el guardar puntos sobres los cuales trabaja el mouse es otra forma de manejar las coordenadas.
 
 # Descripción detallada de los algoritmos desarrollados.
 
 Utilizamos logaritmos en la creación de la tabla,para esta necesitamos los datos que son ingresados en las entradas de las compuertas ,dependiendo del tipo de compuerta se realiza la operación lógica detallada al final con una imagen ,luego de hacer esto ,se obtienen las salidas las cuales se almacenan en una lista ,y estas son las entradas de las próximas compuertas conectadas a ella ,el algoritmo se repite hasta el punto donde la salida no es una entrada o donde se pone el lector de datos,para la tabla se ignora el valor de la entrada y salida pero si se consideran la cantidad de entradas para sacar las posibles combinaciones que puede tener ese circuito y sus respectivos resultados.
+And 
+Se crean las compuertas AND con dos valores de medidas y como n ,numero de entradas ,envia a una lista donde se envia a otra funcion que dibuja la compuerta con sus respectivas entradas y salidas.
+ 
+AndShape 
+Se crean áreas para las AND a utilizar ,en la que se dibujará la compuerta
+ 
+CircuitSimulator 
+Se ejecuta en el main la clase Window para que inicie creando la ventana ,y se obtiene el valor seleccionado en una Jlist creada en otra clase y dependiendo de la selección se llama a crear la compuerta seleccionada
+ 
+CirElement 
+Mueve las coordenadas del mouse y lee estas en la pantalla
+ 
+Component 
+Dibuja conectores ,entradas y salidas ,contienen las listas donde se almacenan los datos de las compuertas
+ 
+ComponentsViewer 
+Se añaden los nombres de las compuertas a la listas ,agrega la Jlist a un panel junto a botones y etiquetas informativas.
+ 
+Connector 
+Crea el conector ya sea entrada o salida depende de esta entra a un método diferente mantiene el estado de la compuerta según el usuario haya puesto y se actualiza constantemente
+ 
+Input 
+Se crean las entradas que dan la información a las compuertas ,cambian datos de 1 a 0 y cambian de color Se configura la acción del objeto cuando se presiona con el mouse
+ 
+Logica 
+Contiene toda la información de la lógica de las compuertas deprendiendo de sus entradas Los métodos son se los principales y luego se combinan para dar origen a las compuertas que son las compuertas combinadas de entre las principales
+ 
+Mouse 
+Contiene en su mayoría las acciones que adquiere el mouse desde lo seleccionado ,localización y en donde realizo un clic
+ 
+Nand 
+Se crean las compuertas NAND con dos valores de medidas y como n ,numero de entradas Se crean métodos que mandan la lógica de las compuertas y dibujan la compuerta .
+ 
+Node 
+Se crean los nodos ,se dibujan se añaden a lista de nodos,se utilizan para las conexiones y uniones de compuertas
+ 
+Nor 
+Se crean las compuertas NOR con dos valores de medidas y como n ,numero de entradas ,envía a una lista donde se envía a otra función que dibuja la compuerta con sus respectivas entradas y salidas.
+ 
+Not 
+Se crean las compuertas NOT con dos valores de medidas Se crean métodos que mandan la lógica de las compuertas y dibujan la compuerta .
+ 
+NotShape 
+Se crean áreas para las NOT a utilizar ,en la que se dibujará la compuerta
+ 
+Or 
+e crean las compuertas OR con dos valores de medidas y como n ,numero de entradas Se crean métodos que mandan la lógica de las compuertas y dibujan la compuerta .
+ 
+OrShape 
+Se crean áreas para las OR a útilizar ,en la que se dibujará la compuerta
+ 
+Output 
+Se crean las output ,dibuja la terminal de los circuitos ,dependiendo de como transformen las compuertas los datos ,los que llegan a la terminal será el mostrado
+ 
+Sheet 
+Da movimiento en el panel , tiene 2 Jradiobutton que dependiendo del seleccionado así será la acción a realizar como dibujar o agregar componentes Da un panel con lineas dibujadas de forma cuadricular
+ 
+TablaLogica 
+Crea una nueva ventana al accionar un botón y esta ventana contiene una tabla de la verdad , contiene todas las combinaciones posibles para el número de compuertas puestas en el panel
+ 
+Table 
+Tiene métodos que su funciones son, uno recibe un número decimal el cual es la cantidad de posibles combinaciones y escribe todos los números binarios hasta llegar a las n posibilidades ,otra agarra ese string y lo compara con el número de posibles combinaciones para que todos tengan la misma cantidad de dígitos y los añade a una matriz
+ 
+TableModel1 
+Contiene información de la tabla ,como columnas y filas ,lee la matriz en la que anteriormente se guardaron los datos y da tamaños de filas y columnas para acomodar la tabla
+ 
+Types 
+Es una clase especifica para la posición de lineas y conectores ,ademas da de que tipo es el conector a crear
+ 
+Verticalbar 
+Nos da una barra de herramientas que tiene 2 botones los cuales se pueden seleccionar y tomar así una función especifica mientras están marcados
+ 
+Window 
+Es la principal para la interfase utilizando en patrón de fachada ,mostrando solo una parte del código ocultando lo principal,esta clase conecta todas las clases que tienen elementos para mostrar en pantalla
+ 
+Wire 
+Esta clase lo que realiza es el dibujar la linea de conexión entre compuertas ,para esto conecta nodos y varia los puntos de una linea con forme se mueve el mouse.
+ 
+Xnor 
+Se crean las compuertas XNOR con dos valores de medidas y como n ,numero de entradas Se crean métodos que mandan la lógica de las compuertas y dibujan la compuerta .
+ 
+Xor 
+Se crean las compuertas XOR con dos valores de medidas y como n ,numero de entradas Se crean métodos que mandan la lógica de las compuertas y dibujan la compuerta . 
+ 
 
 
 
 # Problemas encontrados en forma de bugs de ​github​: 
-* Inserta imagen ,y la siguiente cambia la anterior teniendo dos imágenes iguales 
+* No se puede encontrar la forma en la que se ingresen todas las combinaciones para dar una salida para la tabla de la verdad 
