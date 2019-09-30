@@ -91,7 +91,7 @@ El vector es similar a un array, la diferencia estriba en que un vector crece au
 
 Utilizamos logaritmos en la creación de la tabla,para esta necesitamos los datos que son ingresados en las entradas de las compuertas ,dependiendo del tipo de compuerta se realiza la operación lógica detallada al final con una imagen ,luego de hacer esto ,se obtienen las salidas las cuales se almacenan en una lista ,y estas son las entradas de las próximas compuertas conectadas a ella ,el algoritmo se repite hasta el punto donde la salida no es una entrada o donde se pone el lector de datos,para la tabla se ignora el valor de la entrada y salida pero si se consideran la cantidad de entradas para sacar las posibles combinaciones que puede tener ese circuito y sus respectivos resultados.
 
-![1_Compuertas_logicas_digitales](https://user-images.githubusercontent.com/47611671/65310425-844a4200-db4b-11e9-949a-02cc2b330dd6.jpg)
+![diagrama 2](https://user-images.githubusercontent.com/47611671/65847188-b99a2100-e2fd-11e9-805b-88889b5c3103.png)
 
 # Problemas encontrados en forma de bugs de ​github​: 
 * Inserta imagen ,y la siguiente cambia la anterior teniendo dos imágenes iguales 
