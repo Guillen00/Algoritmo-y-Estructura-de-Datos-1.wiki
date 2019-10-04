@@ -155,19 +155,26 @@ Eso depende del programador, se implementa para ser cuidadoso de no exponer los 
 Es un elemento (lista), la cual su extensión tiene límite, crea una conexión perro Array no es una clase, no se puede extender su límite, pero se puede crear una nueva con un limite más alto y transferir sus datos a la nueva.
 char arrayCaracteres [];
 arrayCaracteres = new char [10];
+
 2.	Lista enlazada 
 Cada elemento es un nodo, son objetos por separados no necesitan guardan en memoria, tiene estructura dinámica el número de nodos no es reparable, los nodos tienen referencias a otros nodos, estos son puntos en una lista, tienen dirección unidireccional en este caso, pero se puede modificar a su conveniencia.
  
+![image](https://user-images.githubusercontent.com/47611671/66211961-41738880-e67a-11e9-83a0-bc9ef56442de.png)
 
 3.	Lista doblemente enlazada 
 Es bidireccional cada nodo hace referencia a dos o más nodos laterales como una simple lista, pero también están conectados de vuelta, se puede devolver desde cualquier punto.
- 
+
+![image](https://user-images.githubusercontent.com/47611671/66211991-55b78580-e67a-11e9-9518-1d848e742ccb.png)
+
 4.	Lista Circular 
 Es la misma idea de las interiores, pero va en solo una dirección, pero con la particularidad de que el último nodo esta conectado a la cabeza, en caso de querer sustituir, agregar o eliminar solo se cambian los límites.
- 
+
+![image](https://user-images.githubusercontent.com/47611671/66212096-8bf50500-e67a-11e9-8263-c6fd0fa8ad75.png)
+
 5.	Pilas (Stacks)
 Son listas que solo dan acceso al último dato insertado, para acceder al siguiente se debe retirar el dato que esta sobre él, LIFO (LAST IN - FIRST OUT: el último que entra es el primero que sale) Puede servir para una búsqueda de profundidad llegar al más bajo e ir subiendo conforme analiza cada dato, tiene un rol vital en muchas situaciones, además muchos algoritmos necesitan de estas pilas.
  
+![image](https://user-images.githubusercontent.com/47611671/66212168-a5964c80-e67a-11e9-9407-86aa1dc0a825.png)
 
 
 
