@@ -153,8 +153,9 @@ Eso depende del programador, se implementa para ser cuidadoso de no exponer los 
 
 1.	Array
 Es un elemento (lista), la cual su extensión tiene límite, crea una conexión perro Array no es una clase, no se puede extender su límite, pero se puede crear una nueva con un limite más alto y transferir sus datos a la nueva.
-char arrayCaracteres [];
-arrayCaracteres = new char [10];
+
+*char arrayCaracteres [];
+*arrayCaracteres = new char [10];
 
 2.	Lista enlazada 
 Cada elemento es un nodo, son objetos por separados no necesitan guardan en memoria, tiene estructura dinámica el número de nodos no es reparable, los nodos tienen referencias a otros nodos, estos son puntos en una lista, tienen dirección unidireccional en este caso, pero se puede modificar a su conveniencia.
