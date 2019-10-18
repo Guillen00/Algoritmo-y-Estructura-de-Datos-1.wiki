@@ -234,33 +234,41 @@ Instrucciones de tiempo constante
 Best, worst and average 
 Se puede manejar el mejor escenario el peor y el escenario medio, es más eficiente pensar en el peor escenario para no confiarse de que todo funciona correctamente siempre pensar en que pasa en tal situación para hacerlo más efectivo.
 Tiempo constante para operaciones constantes, se asigna valores a alguna variable, inserta el elemento en un array, revierte le valor para una tabla hash con una llave, Determina si el numero binario es siempre impar.
-Función logarítmica 
+
+#Función logarítmica 
 Incrementa el tiempo en n veces 
 Ejemplos comunes son:
 Búsqueda binaria e insertar o eliminar un elemento en un grupo 
 
-Lineal
+#Lineal
 El tiempo será igual con cualquier valor 
 Ejemplo Encontrando in elemento en una colección o en un árbol desbalanceado
 For sencillo incrementa en 1
 
-Tiempo logarítmico
+#Tiempo logarítmico
 Buen comportamiento para largos datos 
 Ejemplos Heapsort, Merge sort, Quick sort 
 For incrementa *2
 
-Tiempo Cuadratico
+#Tiempo Cuadratico
 Búsqueda lineal en una matriz 
 Tiempo de complejibilidad de Quicksort puede ser alto
-Insertion sort
+
+#Insertion sort
 2 For sencillos incrementando en 1
 
-Métodos de Ordenamiento
-Notación Big- O
+#Métodos de Ordenamiento
+
+
+#Notación Big- O
+
 -El trabajo puede ser calculado como función de tamaño de entrada del algoritmo.
 -Es posible expresar una aproximación de esta función usando notación matemática llamada Orden de Magnitud o Big-O
-Insertion Sort
+
+#Insertion Sort
+
 Este es uno de los métodos más sencillos. Consta de tomar uno por uno los elementos de un arreglo y recorrerlo hacia su posición con respecto a los anteriormente ordenados. Así empieza con el segundo elemento y lo ordena con respecto al primero. Luego sigue con el tercero y lo coloca en su posición ordenada con respecto a los dos anteriores, así sucesivamente hasta recorrer todas las posiciones del arreglo. Este es el algoritmo:
+
 Procedimiento Insertion Sort
 Este procedimiento recibe el arreglo de datos a ordenar a[] y altera las posiciones de sus elementos hasta dejarlos ordenados de menor a mayor. N representa el número de elementos que contiene a[].
 
@@ -268,7 +276,7 @@ Este procedimiento recibe el arreglo de datos a ordenar a[] y altera las posicio
 
 
  
-Código 
+#Código 
 // Java program for implementation of Insertion Sort 
 class InsertionSort { 
     /*Function to sort array using insertion sort*/
@@ -312,7 +320,8 @@ class InsertionSort {
     } 
 }
 
-Selection Sort
+#Selection Sort
+
 El método de ordenamiento por selección consiste en encontrar el menor de todos los elementos del arreglo e intercambiarlo con el que está en la primera posición. Luego el segundo más pequeño, y así sucesivamente hasta ordenar todo el arreglo.
 
 
@@ -334,7 +343,8 @@ arr [] = 64 25 12 22 11
 // y colocarlo al comienzo de arr [3 ... 4]
 11 12 22 25 64
 
-Código
+#Código
+
 // Java program for implementation of Selection Sort 
 class SelectionSort 
 { 
@@ -379,10 +389,12 @@ class SelectionSort
     } 
 }
 
-ShellSort 
+#ShellSort 
+
 Es principalmente una variación de Insertion Sort . En el orden de inserción, movemos los elementos solo una posición adelante. Cuando un elemento tiene que moverse mucho más adelante, intervienen muchos movimientos. La idea de shellSort es permitir el intercambio de elementos lejanos. En shellSort, hacemos que la matriz se clasifique h para un gran valor de h. Seguimos reduciendo el valor de h hasta que se convierte en 1. Se dice que una matriz está ordenada en h si se ordenan todas las sublistas de cada elemento h.
  
-Código 
+#Código 
+
 // Java implementation of ShellSort 
 class ShellSort 
 { 
@@ -445,27 +457,35 @@ class ShellSort
 
 
 
-Bubble Sort
+#Bubble Sort
+
 El bubble sort, también conocido como ordenamiento burbuja, funciona de la siguiente manera: Se recorre el arreglo intercambiando los elementos adjacentes que estén desordenados. Se recorre el arreglo tantas veces hasta que ya no haya cambios. Prácticamente lo que hace es tomar el elemento mayor y lo va recorriendo de posición en posición hasta ponerlo en su lugar.
+
 Ejemplo:
+
 primer paso:
 ( 5 1 4 2 8) -> ( 1 5 4 2 8), aquí, el algoritmo compara los dos primeros elementos y cambia desde 5> 1.
 (1 5 4 2 8) -> (1 4 5 2 8), Cambiar desde 5> 4
 (1 4 5 2 8) -> (1 4 2 5 8), Cambiar desde 5> 2
 (1 4 2 5 8 ) -> (1 4 2 5 8 ), Ahora , dado que estos elementos ya están en orden (8> 5), el algoritmo no los intercambia.
+
 Segundo pase:
 ( 1 4 2 5 8) -> ( 1 4 2 5 8)
 (1 4 2 5 8) -> (1 2 4 5 8), Swap since 4> 2
 (1 2 4 5 8) -> (1 2 4 5 8)
 (1 2 4 5 8 ) -> (1 2 4 5 8 )
+
 Ahora, la matriz ya está ordenada, pero nuestro algoritmo no sabe si está completa. El algoritmo necesita un pase completo sin ningún intercambio para saber que está ordenado.
+
 Tercer Pase:
+
 ( 1 2 4 5 8) -> ( 1 2 4 5 8)
 (1 2 4 5 8) -> (1 2 4 5 8)
 (1 2 4 5 8) -> (1 2 4 5 8 )
 (1 2 4 5 8 ) -> (1 2 4 5 8 )
 
-Código 
+#Código 
+
 // Java program for implementation of Bubble Sort 
 class BubbleSort 
 { 
@@ -502,13 +522,16 @@ class BubbleSort
         ob.printArray(arr); 
     } 
 } 
-Merge Sort
+
+#Merge Sort
+
 El método Quicksort divide la estructura en dos y ordena cada mitad recursivamente. El caso del MergeSort es el opuesto, es decir, en éste método de unen dos estructuras ordenadas para formar una sola ordenada correctamente.
 Tiene la ventaja de que utiliza un tiempo proporcional a: n log (n), su desventaja radica en que se requiere de un espacio extra para el procedimiento.
 Este tipo de ordenamiento es útil cuando se tiene una estructura ordenada y los nuevos datos a añadir se almacenan en una estructura temporal para después agregarlos a la estructura original de manera que vuelva a quedar ordenada.
  
-Código
-/* Java program for Merge Sort */
+#Código
+
+//* Java program for Merge Sort */
 class MergeSort 
 { 
     // Merges two subarrays of arr[]. 
@@ -613,15 +636,19 @@ class MergeSort
     } 
 }
 
-QuickSort
+#QuickSort
+
 Al igual que Merge Sort , QuickSort es un algoritmo Divide and Conquer. Elige un elemento como pivote y divide la matriz dada alrededor del pivote seleccionado. Hay muchas versiones diferentes de quickSort que seleccionan pivote de diferentes maneras.
-1.	Elija siempre el primer elemento como pivote.
-2.	Elija siempre el último elemento como pivote (implementado a continuación)
-3.	Elija un elemento aleatorio como pivote.
-4.	Elija la mediana como pivote.
+
+*1.	Elija siempre el primer elemento como pivote.
+*2.	Elija siempre el último elemento como pivote (implementado a continuación)
+*3.	Elija un elemento aleatorio como pivote.
+*4.	Elija la mediana como pivote.
+
 El proceso clave en quickSort es la partición (). El objetivo de las particiones es, dada una matriz y un elemento x de la matriz como pivote, colocar x en su posición correcta en una matriz ordenada y colocar todos los elementos más pequeños (más pequeños que x) antes de x, y poner todos los elementos mayores (más grandes que x) después X. Todo esto debe hacerse en tiempo lineal.
  
-Código
+#Código
+
 // Java program for implementation of QuickSort 
 class QuickSort 
 { 
@@ -699,11 +726,14 @@ class QuickSort
         printArray(arr); 
     } 
 } 
-Radix sort
+
+#Radix sort
+
 El límite inferior para el algoritmo de clasificación basado en comparación (clasificación de combinación, clasificación de montón, clasificación rápida, etc.) es Ω (nLogn), es decir, no pueden funcionar mejor que nLogn.
 El ordenamiento de conteo es un algoritmo de ordenamiento de tiempo lineal que ordena en tiempo O (n + k) cuando los elementos están en el rango de 1 a k.
 
 ¿Qué pasa si los elementos están en el rango de 1 a n 2 ?
+
 No podemos usar la ordenación de conteo porque la ordenación de conteo tomará O (n 2 ), lo cual es peor que los algoritmos de ordenación basados en comparación. ¿Podemos ordenar tal matriz en tiempo lineal?
 Radix Sort es la respuesta. La idea de Radix Sort es hacer una ordenación dígito por dígito comenzando desde el dígito menos significativo hasta el dígito más significativo. La ordenación por radix usa la ordenación por conteo como una subrutina para ordenar.
 
@@ -711,19 +741,29 @@ El algoritmo de clasificación de radix
 
 1) Haga lo siguiente para cada dígito i donde i varía del dígito menos significativo al dígito más significativo.
 …………. a) Ordene la matriz de entrada usando el orden de conteo (o cualquier orden estable) de acuerdo con el i-ésimo dígito.
+
 Ejemplo:
+
 lista original sin clasificar:
+
 170, 45, 75, 90, 802, 24, 2, 66
-La clasificación por el dígito menos significativo (lugar 1) da: [* Observe que mantenemos 802 antes de 2, porque 802 ocurrió antes de 2 en la lista original, y de manera similar para los pares 170 y 90 y 45 y 75.]
+
+La clasificación por el dígito menos significativo (lugar 1) da: 
+[* Observe que mantenemos 802 antes de 2, porque 802 ocurrió antes de 2 en la lista original, y de manera similar para los pares 170 y 90 y 45 y 75.]
+
 17 0 , 9 0 , 80 2 ,  2 , 2 4 , 4 5 , 7 5 , 6 6
 
 
 
 Al ordenar por el siguiente dígito (lugar de 10) se obtiene: [* Observe que 802 vuelve a aparecer antes que 2 como 802 antes que 2 en la lista anterior.]
 8 0 2, 2,  2 4,  4 5,  6 6, 1 7 0,  7 5,  9 0
+
 La clasificación por el dígito más significativo (lugar de los 100) da:
+
 2, 24, 45, 66, 75, 90,  1 70,  8 02
-Código 
+
+#Código 
+
 // Radix sort Java implementation 
 import java.io.*; 
 import java.util.*; 
@@ -803,25 +843,28 @@ class Radix {
     } 
 } 
 
-Arboles y Grafos 
+#Arboles y Grafos 
+
 Se representan con matrices y listas, es una estructura  de una árbol invertido, tiene combinaciones ventajosas para ordenar listas y enlazar listas, se obtienen búsquedas más rápidas y es más rápido insertar y eliminar también nos permite ver relaciones entre elementos con arrays de busca mas rápido que con listas enlazadas.
 Un árbol consiste de nodos y aristas que conectan los nodos representados con círculos conectados por estas aristas.
  Los nodos están compuestos por datos y referencias (conexiones) , los árboles son identidades matemáticas y existen mucho conocimiento sobre los arboles.
+
 Tipos de arboles 
-	Binary trees
-	Heap trees
-	AVL
-	Splay
-	B ,B+, B*
-	Expression tres
-	N-ary tres
+*	Binary trees
+*	Heap trees
+*	AVL
+*	Splay
+*	B ,B+, B*
+*	Expression tres
+*	N-ary tres
 
 Aplicaciones 
-	Implementado en carpetas 
-	Búsqueda organizadas son necesarios 
-	Bases de datos como B trees o cualquiera de estas variaciones 
-	Algoritmos de compresión 
-	Los compiladores usan arboles para representar expresiones sintácticas 
+*	Implementado en carpetas 
+*	Búsqueda organizadas son necesarios 
+*	Bases de datos como B trees o cualquiera de estas variaciones 
+*	Algoritmos de compresión 
+*	Los compiladores usan arboles para representar expresiones sintácticas 
+
 Para hacer un recorrido, lo que se hace es caminar por los nodos para encontrar el que se busca, solo puede haber una raíz, cada nodo solo puede tener solo un padre (una arista para arriba ) excepto la raíz , pero si pueden tener varias aristas para abajo y las terminales se les llama Hojas, los nodos se pueden considerar como padres de un sub árbol
 La longitud del camino es la cantidad de aristas por las que pasa  y el camino hacia si mismo es de 0 y una ruta única para llegar a cada nodo y su profundidad es la cantidad de aristas o su camino a la raíz , la altura es el camino más largo del nodo a una hoja , se visitan los nodos para poder recorrerlo y atravesar un árbol es pasar por los nodos con un orden especifico 
 
