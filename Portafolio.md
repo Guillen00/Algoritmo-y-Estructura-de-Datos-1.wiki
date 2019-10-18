@@ -277,6 +277,7 @@ Este procedimiento recibe el arreglo de datos a ordenar a[] y altera las posicio
 
  
 #Código 
+
 // Java program for implementation of Insertion Sort 
 class InsertionSort { 
     /*Function to sort array using insertion sort*/
