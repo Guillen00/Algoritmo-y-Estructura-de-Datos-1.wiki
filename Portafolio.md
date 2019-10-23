@@ -896,7 +896,7 @@ Se puede re balancear derecho-Izquierda o viceversa lo que hace es que cambia da
 
 ![image](https://user-images.githubusercontent.com/47611671/67406596-7f761500-f573-11e9-870f-e5dfa932df79.png)
 
-#Jay Tree
+#Splay Tree
 
 
 
