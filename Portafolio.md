@@ -273,7 +273,7 @@ Procedimiento Insertion Sort
 Este procedimiento recibe el arreglo de datos a ordenar a[] y altera las posiciones de sus elementos hasta dejarlos ordenados de menor a mayor. N representa el número de elementos que contiene a[].
 
 
-
+![image](https://user-images.githubusercontent.com/47611671/67399516-99aaf580-f569-11e9-98dd-627992ffe200.png)
 
  
 #Código 
@@ -394,6 +394,8 @@ class SelectionSort
 
 Es principalmente una variación de Insertion Sort . En el orden de inserción, movemos los elementos solo una posición adelante. Cuando un elemento tiene que moverse mucho más adelante, intervienen muchos movimientos. La idea de shellSort es permitir el intercambio de elementos lejanos. En shellSort, hacemos que la matriz se clasifique h para un gran valor de h. Seguimos reduciendo el valor de h hasta que se convierte en 1. Se dice que una matriz está ordenada en h si se ordenan todas las sublistas de cada elemento h.
  
+![image](https://user-images.githubusercontent.com/47611671/67399662-c828d080-f569-11e9-825c-03a91778ab5e.png)
+
 #Código 
 
 // Java implementation of ShellSort 
@@ -529,7 +531,9 @@ class BubbleSort
 El método Quicksort divide la estructura en dos y ordena cada mitad recursivamente. El caso del MergeSort es el opuesto, es decir, en éste método de unen dos estructuras ordenadas para formar una sola ordenada correctamente.
 Tiene la ventaja de que utiliza un tiempo proporcional a: n log (n), su desventaja radica en que se requiere de un espacio extra para el procedimiento.
 Este tipo de ordenamiento es útil cuando se tiene una estructura ordenada y los nuevos datos a añadir se almacenan en una estructura temporal para después agregarlos a la estructura original de manera que vuelva a quedar ordenada.
- 
+
+![image](https://user-images.githubusercontent.com/47611671/67399891-1ccc4b80-f56a-11e9-99a2-53813440f713.png)
+
 #Código
 
 //* Java program for Merge Sort */
@@ -647,7 +651,8 @@ Al igual que Merge Sort , QuickSort es un algoritmo Divide and Conquer. Elige un
 *4.	Elija la mediana como pivote.
 
 El proceso clave en quickSort es la partición (). El objetivo de las particiones es, dada una matriz y un elemento x de la matriz como pivote, colocar x en su posición correcta en una matriz ordenada y colocar todos los elementos más pequeños (más pequeños que x) antes de x, y poner todos los elementos mayores (más grandes que x) después X. Todo esto debe hacerse en tiempo lineal.
- 
+![image](https://user-images.githubusercontent.com/47611671/67399948-32417580-f56a-11e9-8630-8178c960ccc7.png)
+
 #Código
 
 // Java program for implementation of QuickSort 
