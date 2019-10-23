@@ -874,4 +874,29 @@ Aplicaciones
 Para hacer un recorrido, lo que se hace es caminar por los nodos para encontrar el que se busca, solo puede haber una raíz, cada nodo solo puede tener solo un padre (una arista para arriba ) excepto la raíz , pero si pueden tener varias aristas para abajo y las terminales se les llama Hojas, los nodos se pueden considerar como padres de un sub árbol
 La longitud del camino es la cantidad de aristas por las que pasa  y el camino hacia si mismo es de 0 y una ruta única para llegar a cada nodo y su profundidad es la cantidad de aristas o su camino a la raíz , la altura es el camino más largo del nodo a una hoja , se visitan los nodos para poder recorrerlo y atravesar un árbol es pasar por los nodos con un orden especifico 
 
+#AVL tree
+
+Adelson-Velskii y Landis
+
+Es una búsqueda con un árbol balanceado, en el contexto AVL el tamaño máximo es de más uno
+un árbol nulo es de tamaño cero,cada conexión tiene de diferencia uno no se puede más.
+Insertar Operacion 
+siguen el mismo proceso como el árbol de búsqueda anterior binario, todas las hojas tienen un factor de balance 0 , al insertar nuevo valor hay que hacer BackTrack y volver a hacer el factor de balance 
+
+![image](https://user-images.githubusercontent.com/47611671/67406211-024aa000-f573-11e9-8332-4937369919b3.png)
+
+#Rotación Simple 
+
+Se puede re balancear derecho-Izquierda o viceversa lo que hace es que cambia da forma del árbol de forma recata a tener una raíz y sus hijos ordenados 
+
+![image](https://user-images.githubusercontent.com/47611671/67406121-e6df9500-f572-11e9-9209-73020b64de80.png)
+
+
+#Doble Rotación 
+
+![image](https://user-images.githubusercontent.com/47611671/67406596-7f761500-f573-11e9-870f-e5dfa932df79.png)
+
+#Jay Tree
+
+
 
