@@ -897,6 +897,47 @@ Se puede re balancear derecho-Izquierda o viceversa lo que hace es que cambia da
 ![image](https://user-images.githubusercontent.com/47611671/67406596-7f761500-f573-11e9-870f-e5dfa932df79.png)
 
 #Splay Tree
+Un árbol splay es una implementación eficiente de un árbol de búsqueda binaria equilibrado que aprovecha la localidad en las claves utilizadas en las solicitudes de búsqueda entrantes. Para muchas aplicaciones, existe una excelente localidad clave. Un buen ejemplo es un enrutador de red. Un enrutador de red recibe paquetes de red a una velocidad alta de las conexiones entrantes y debe decidir rápidamente qué cable de salida enviar cada paquete, en función de la dirección IP en el paquete. El enrutador necesita una tabla grande (un mapa) que se pueda usar para buscar una dirección IP y averiguar qué conexión saliente usar. Si una dirección IP se ha usado una vez, es probable que se vuelva a usar, quizás muchas veces. Los árboles de separación pueden proporcionar un buen rendimiento en esta situación.
+Un árbol que se ordena por orden de frecuencia, además tiene varios tipos de rotación como Zig Zag ,Zig Zig, Zag Zag
+En el Zig hijo Izquierdo y Zag hijo derecho se va siguiendo la secuencia según el tipo
+Es importante destacar que los árboles de separación ofrecen un rendimiento amortiguado de O (lg n ) ; una secuencia de operaciones M en un árbol de visualización de n- nodos toma tiempo O ( M lg n ) .
+
+Un árbol splay es un árbol de búsqueda binario. Sin embargo, tiene una diferencia interesante: cada vez que se busca un elemento en el árbol, el árbol de separación se reorganiza para mover ese elemento a la raíz del árbol, sin romper el árbol de búsqueda binario invariante. Si la siguiente solicitud de búsqueda es para el mismo elemento, se puede devolver de inmediato. En general, si se usa mucho un pequeño número de elementos, tenderán a encontrarse cerca de la parte superior del árbol y, por lo tanto, se encontrarán rápidamente.
+
+#Rotación 1: rotación simple
+
+La rotación de árbol simple utilizada en árboles AVL y treaps también se aplica en la raíz del árbol de despliegue, moviendo el nodo desplegado x hacia arriba para convertirse en la nueva raíz del árbol. Aquí tenemos A < x < B < y < C, y el nodo abocinada es ya sea x o y dependiendo de la dirección de la rotación es. Se resalta en rojo.
 
 
+#Rotación 2: Zig-Zig y Zag-Zag
+
+Más abajo en el árbol, las rotaciones se realizan en pares para que los nodos en el camino desde el nodo extendido a la raíz se acerquen más a la raíz en promedio. En el caso "zig-zig", el nodo desplegado es el hijo izquierdo de un hijo izquierdo o el hijo derecho de un hijo derecho ("zag-zag").
+
+
+#Rotación 3: Zig-Zag
+
+En el caso de "zig-zag", el nodo desplegado es el hijo izquierdo de un hijo derecho o viceversa. Las rotaciones producen un subárbol cuya altura es menor que la del árbol original. Por lo tanto, esta rotación mejora el equilibrio del árbol. En cada uno de los dos casos mostrados, es el nodo desplegado.
+
+![image](https://user-images.githubusercontent.com/47611671/67576605-1c63ba00-f6fc-11e9-9e97-a6ebe2d7c8a0.png)
+
+#Inserción
+
+Es igual que en el árbol binario de búsqueda con la salvedad de que se realiza una biselación sobre el nodo insertado. Además, si el valor de clave a insertar ya existe en el árbol, se bisela el nodo que lo contiene
+
+#Buscar
+
+La búsqueda de un valor de clave en un árbol biselado tiene la característica particular de que modifica la estructura del árbol. El descenso se efectúa de la misma manera que un árbol binario de búsqueda, pero si se encuentra un nodo cuyo valor de clave coincide con el buscado, se realiza una biselación de ese nodo. Si no se encuentra, el nodo biselado será aquel que visitamos por último antes de descartar la búsqueda. Así, la raíz contendrá un sucesor o predecesor del nodo buscado.
+
+#Extracción
+
+Esta operación requiere dos biselaciones. Primero se busca el nodo que contiene el valor de clave que se debe extraer. Si no se encuentra, el árbol es biselado en el último nodo examinado y no se realiza ninguna acción adicional. Si se encuentra, el nodo se bisela y se elimina. Con esto el árbol se queda separado en dos mitades, por lo que hay que seleccionar un nodo que haga las veces de raíz. Al ser un árbol binario de búsqueda y estar todos los valores de clave ordenados, podemos elegir como raíz el mayor valor del subárbol izquierdo o el menor valor de clave del derecho.
+
+
+#Heap
+
+Un Heap es una estructura de datos especial basada en un árbol en la que el árbol es un árbol binario completo. En general, los montones pueden ser de dos tipos:
+
+-Max-Heap : en un Max-Heap, la clave presente en el nodo raíz debe ser la mejor entre las claves presentes en todos sus elementos secundarios. La misma propiedad debe ser recursivamente verdadera para todos los subárboles en ese árbol binario.
+
+-Min-Heap : en un Min-Heap, la clave presente en el nodo raíz debe ser mínima entre las claves presentes en todos sus elementos secundarios. La misma propiedad debe ser recursivamente verdadera para todos los subárboles en ese árbol binario.
 
