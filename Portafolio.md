@@ -1089,11 +1089,18 @@ Si al eliminar un elemento de un nodo hoja el nodo se ha quedado con menos eleme
 
 
 #Propiedades
+
+
 Propiedad #1 Si la raiz es un nodo, este tiene como maximo m Brechas pero no menos de dos hijos  
+
 Propiedad #2 Todos los nodos excepto la raiz y tienen almenos m/2 y 2 hijos
+
 Propiedad #3 Todos los nodos con n-1 llaves teniendo n hijos 
+
 Propiedad #4 Todos los nodos excepto la raiz tienen almenos [m/2]-1 llaves y como maximo m-1 llaves 
+
 Propiedad #5 Todas las llaves sin en un nodo deben estar acendentemente 
+
 Propiedad #6 Todas las hojas de los nodos deben estar a un mismo nivel 
 
 
