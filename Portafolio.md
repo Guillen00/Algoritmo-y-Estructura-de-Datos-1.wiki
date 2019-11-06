@@ -941,3 +941,164 @@ Un Heap es una estructura de datos especial basada en un árbol en la que el ár
 
 -Min-Heap : en un Min-Heap, la clave presente en el nodo raíz debe ser mínima entre las claves presentes en todos sus elementos secundarios. La misma propiedad debe ser recursivamente verdadera para todos los subárboles en ese árbol binario.
 
+Montón Binario
+Un montón binario es un árbol binario con las siguientes propiedades.
+1) Es un árbol completo (todos los niveles están completamente llenos, excepto posiblemente el último nivel y el último nivel tiene todas las teclas lo más a la izquierda posible). Esta propiedad de Binary Heap los hace adecuados para ser almacenados en una matriz.
+
+2) Un montón binario es Min Heap o Max Heap. En un Min Binary Heap, la clave en la raíz debe ser mínima entre todas las claves presentes en Binary Heap. La misma propiedad debe ser recursivamente verdadera para todos los nodos en Binary Tree. Max Binary Heap es similar a MinHeap.
+
+Ejemplos de Min Heap:
+
+
+
+ 
+
+            10 10
+         / \ / \
+       20 100 15 30
+      / / \ / \
+    30 40 50 100 40
+¿Cómo se representa el montón binario?
+Un montón binario es un árbol binario completo. Un montón binario generalmente se representa como una matriz.
+
+El elemento raíz estará en Arr [0].
+La siguiente tabla muestra los índices de otros nodos para el i-ésimo nodo, es decir, Arr [i]:
+Arr [(i-1) / 2] Devuelve el nodo padre
+Arr [(2 * i) +1] Devuelve el nodo secundario izquierdo
+Arr [(2 * i) +2] Devuelve el nodo secundario derecho
+El método transversal utilizado para lograr la representación de matriz es el orden de nivel
+
+![image](https://user-images.githubusercontent.com/47611671/68305436-4a86b980-006d-11ea-8589-ea47e4e7bbd5.png)
+
+Aplicaciones de montones:
+1) Heap Sort: Heap Sort usa Binary Heap para ordenar una matriz en tiempo O (nLogn).
+
+2) Cola de prioridad: Las colas de prioridad se pueden implementar de manera eficiente utilizando Binary Heap porque admite operaciones de inserción (), eliminación () y extracción máxima (), disminución de clave () en tiempo O (logn). Binomoial Heap y Fibonacci Heap son variaciones de Binary Heap. Estas variaciones realizan la unión también de manera eficiente.
+
+3) Algoritmos de gráficos: las colas de prioridad se usan especialmente en Algoritmos de gráficos como la ruta más corta de Dijkstra y el árbol de expansión mínima de Prim.
+
+4) Muchos problemas se pueden resolver de manera eficiente utilizando montones. Ver a continuación, por ejemplo.
+a) K.º elemento más grande en una matriz.
+b) Ordenar una matriz casi ordenada /
+c) Combinar K matrices ordenadas.
+
+Operaciones en Min Heap:
+1) getMini (): devuelve el elemento raíz de Min Heap. La complejidad temporal de esta operación es O (1).
+
+2) extractMin (): elimina el elemento mínimo de MinHeap. La complejidad temporal de esta operación es O (inicio de sesión) ya que esta operación necesita mantener la propiedad de almacenamiento dinámico (llamando a heapify ()) después de eliminar la raíz.
+
+3) decrecienteTecla (): disminuye el valor de la clave. La complejidad temporal de esta operación es O (Logn). Si el valor clave de disminución de un nodo es mayor que el padre del nodo, entonces no necesitamos hacer nada. De lo contrario, debemos recorrer hacia arriba para corregir la propiedad de montón violada.
+
+4) insert (): insertar una nueva clave lleva tiempo O (Logn). Agregamos una nueva clave al final del árbol. SI la nueva clave es mayor que su padre, entonces no necesitamos hacer nada. De lo contrario, debemos recorrer hacia arriba para corregir la propiedad de montón violada.
+
+5) eliminar (): eliminar una clave también lleva tiempo O (Iniciar sesión). Reemplazamos la clave que se eliminará con minum infinite llamando a disminuirKey (). Después de disminuirKey (), el valor menos infinito debe alcanzar la raíz, por lo que llamamos a extractMin () para eliminar la clave.
+
+#N-Ary tree
+
+Dado un árbol N-Ary, encuentra la profundidad del árbol. Un árbol N-Ary es un árbol en el que los nodos pueden tener como máximo N hijos.
+
+![image](https://user-images.githubusercontent.com/47611671/68305885-119b1480-006e-11ea-9e59-84973785f6e3.png)
+
+![image](https://user-images.githubusercontent.com/47611671/68305899-1cee4000-006e-11ea-9258-f6c558b8511a.png)
+
+#The tree
+El árbol representa los nodos conectados por bordes. Discutiremos el árbol binario o el árbol de búsqueda binario específicamente.
+
+Binary Tree es una estructura de datos especial que se utiliza para el almacenamiento de datos. Un árbol binario tiene una condición especial de que cada nodo puede tener un máximo de dos hijos. Un árbol binario tiene los beneficios de una matriz ordenada y una lista vinculada, ya que la búsqueda es tan rápida como en una matriz ordenada y la operación de inserción o eliminación es tan rápida como en una lista vinculada.
+
+![image](https://user-images.githubusercontent.com/47611671/68306001-4e670b80-006e-11ea-8b76-3f8317ce72e3.png)
+
+
+
+#B-trees
+Son estructuras de datos de árbol que se encuentran comúnmente en las implementaciones de bases de datos y sistemas de archivos. Al igual que los árboles binarios de búsqueda, son árboles balanceados de búsqueda, pero cada nodo puede poseer más de dos hijos.1​ Los árboles B mantienen los datos ordenados y las inserciones y eliminaciones se realizan en tiempo logarítmico amortizado.
+
+Utiliza disco para almacenar
+
+*Búsqueda
+
+La búsqueda es similar a la de los árboles binarios. Se empieza en la raíz, y se recorre el árbol hacia abajo, escogiendo el sub-nodo de acuerdo a la posición relativa del valor buscado respecto a los valores de cada nodo. Típicamente se utiliza la búsqueda binaria para determinar esta posición relativa.
+
+#Procedimiento
+
+Ejemplo2 inserción en árbol B.
+
+Situarse en el nodo raíz.
+
+(*) Comprobar si contiene la clave a buscar.
+Encontrada fin de procedimiento.
+No encontrada:
+
+Si es hoja no existe la clave.
+
+En otro caso el nodo actual es el hijo que corresponde:
+
+La clave a buscar k < k1: hijo izquierdo.
+
+La clave a buscar k > ki y k < ki+1 hijo iésimo.
+
+Volver a paso 2(*).
+
+*Inserción
+
+Las inserciones se hacen en los nodos hoja.
+
+Realizando una búsqueda en el árbol, se halla el nodo hoja en el cual debería ubicarse el nuevo elemento.
+
+Si el nodo hoja tiene menos elementos que el máximo número de elementos legales, entonces hay lugar para uno más. Inserte el nuevo elemento en el nodo, respetando el orden de los elementos.
+
+De otra forma, el nodo debe ser dividido en dos nodos. La división se realiza de la siguiente manera:
+
+Se escoge el valor medio entre los elementos del nodo y el nuevo elemento.
+
+Los valores menores que el valor medio se colocan en el nuevo nodo izquierdo, y los valores mayores que el valor medio se 
+colocan en el nuevo nodo derecho; el valor medio actúa como valor separador.
+
+El valor separador se debe colocar en el nodo padre, lo que puede provocar que el padre sea dividido en dos, y así sucesivamente.
+
+Si las divisiones de nodos suben hasta la raíz, se crea una nueva raíz con un único elemento como valor separador, y dos hijos. Es por esto por lo que la cota inferior del tamaño de los nodos no se aplica a la raíz. El máximo número de elementos por nodo es U-1. 
+Así que debe ser posible dividir el número máximo de elementos U-1 en dos nodos legales. Si este número fuera impar, entonces U=2L, y cada uno de los nuevos nodos tendrían (U-2)/2 = L-1 elementos, y por lo tanto serían nodos legales. Si U-1 fuera par, U=2L-1, así que habría 2L-2 elementos en el nodo. La mitad de este número es L-1, que es el número mínimo de elementos permitidos por nodo.
+
+Un algoritmo mejorado admite una sola pasada por el árbol desde la raíz, hasta el nodo donde la inserción tenga lugar, dividiendo todos los nodos que estén llenos encontrados a su paso. Esto evita el costo de volver a cargar en memoria los nodos padres (lo que puede llegar a ser caro si los nodos se encuentran en una memoria secundaria). Sin embargo, para usar este algoritmo mejorado, debemos ser capaces de enviar un elemento al nodo padre y dividir el resto U-2 elementos en 2 nodos legales, sin añadir un nuevo elemento. Esto requiere que U=2L en lugar de U=L-1, lo que explica por qué algunos libros de texto imponen este requisito en la definición de árboles-B.
+
+![image](https://user-images.githubusercontent.com/47611671/68304939-63db3600-006c-11ea-80ce-ca155211859a.png)
+
+*Eliminación
+
+La eliminación de un elemento es directa si no se requiere corrección para garantizar sus propiedades. Hay dos estrategias populares para eliminar un nodo de un árbol B.
+
+localizar y eliminar el elemento, y luego corregir, o
+hacer una única pasada de arriba a abajo por el árbol, pero cada vez que se visita un nodo, reestructurar el árbol para que cuando se encuentre el elemento a ser borrado, pueda eliminarse sin necesidad de continuar reestructurando
+Se pueden dar dos problemas al eliminar elementos. Primero, el elemento puede ser un separador de un nodo interno. Segundo, puede suceder que al borrar el elemento número de elementos del nodo quede debajo de la cota mínima. Estos problemas se tratan a continuación en orden.
+
+Eliminación en un nodo hoja
+Busque el valor a eliminar.
+Si el valor se encuentra en un nodo hoja, se elimina directamente la clave, posiblemente dejándolo con muy pocos elementos; por lo que se requerirán cambios adicionales en el árbol.
+
+eliminar clave 20 de un nodo interno.
+Eliminación en un nodo interno
+(recursivamente) del nuevo nodillo.
+
+En el segundo caso, uno de los dos nodos hijos tienen un número de elementos mayor que el mínimo. Entonces izquierdo o el menor elemento del nuevo separador.
+
+Como se ha eliminado un elemento de un nodo hoja, se trata este caso de manera equivalente.
+Rebalanceo después de la eliminación
+Si al eliminar un elemento de un nodo hoja el nodo se ha quedado con menos elementos que el mínimo permitido, algunos elementos se deben redistribuir. En algunos casos el cambio lleva la deficiencia al nodo padre, y la redistribución se debe aplicar iterativamente hacia arriba del árbol, quizá incluso hasta a la raíz. Dado que la cota mínima en el número de elementos no se aplica a la raíz, el problema desaparece cuando llega a ésta.
+
+![image](https://user-images.githubusercontent.com/47611671/68304984-7b1a2380-006c-11ea-800d-7b99ca66bfb2.png)
+
+
+#Propiedades
+Propiedad #1 Si la raiz es un nodo, este tiene como maximo m Brechas pero no menos de dos hijos  
+Propiedad #2 Todos los nodos excepto la raiz y tienen almenos m/2 y 2 hijos
+Propiedad #3 Todos los nodos con n-1 llaves teniendo n hijos 
+Propiedad #4 Todos los nodos excepto la raiz tienen almenos [m/2]-1 llaves y como maximo m-1 llaves 
+Propiedad #5 Todas las llaves sin en un nodo deben estar acendentemente 
+Propiedad #6 Todas las hojas de los nodos deben estar a un mismo nivel 
+
+
+Los arboles b trees siempre están perfectamente balanceados, los nodos usualmente se llaman paginas en memoria , el propósito es reducir la búsqueda, reduciendo el acceso al disco.
+
+![image](https://user-images.githubusercontent.com/47611671/68304886-50c86600-006c-11ea-8f53-4ab7f109ba92.png)
+
+El número de los nodos es solo la llave para poder ingresar a la información del nodo 
