@@ -1109,3 +1109,27 @@ Los arboles b trees siempre están perfectamente balanceados, los nodos usualmen
 ![image](https://user-images.githubusercontent.com/47611671/68304886-50c86600-006c-11ea-8f53-4ab7f109ba92.png)
 
 El número de los nodos es solo la llave para poder ingresar a la información del nodo 
+  
+#Variaciones del B trees
+
+*B+ trees
+
+Un árbol B + es un árbol N-ario con un número variable pero a menudo grande de hijos por nodo. Un árbol B + consiste en una raíz, nodos internos y hojas. La raíz puede ser una hoja o un nodo con dos o más hijos.
+
+Un árbol B + puede verse como un árbol B en el que cada nodo contiene solo claves (no pares de clave-valor), y al que se agrega un nivel adicional en la parte inferior con hojas vinculadas.
+
+El valor principal de un árbol B + es almacenar datos para una recuperación eficiente en un contexto de almacenamiento orientado a bloques, en particular, sistemas de archivos. Esto se debe principalmente a que, a diferencia de los árboles de búsqueda binarios, los árboles B + tienen un despliegue muy alto (número de punteros a nodos secundarios en un nodo, generalmente del orden de 100 o más), lo que reduce el número de operaciones de E / S necesarias para encontrar un elemento en el árbol.
+
+![image](https://user-images.githubusercontent.com/47611671/68308315-45783900-0072-11ea-8fc6-890fef1a54ab.png)
+
+#Expression tree
+
+Un árbol de expresiones es una representación de expresiones dispuestas en una estructura de datos tipo árbol. En otras palabras, es un árbol con hojas como operandos de la expresión y los nodos contienen los operadores. Similar a otras estructuras de datos, la interacción de datos también es posible en un árbol de expresión. Los árboles de expresión se utilizan principalmente para analizar, evaluar y modificar expresiones, especialmente expresiones complejas.
+Cada operador es un token en el lenguaje de programación 
+
+Los árboles de expresión son una de las mejores técnicas para representar el código a nivel de lenguaje en forma de datos, que se almacena en una estructura en forma de árbol. Un árbol de expresión se considera una representación en memoria de una expresión lambda. El árbol hace que la estructura que contiene la expresión lambda sea más explícita y transparente. El árbol de expresión se creó para convertir el código en una cadena que puede pasar a otros procesos como entradas. Contiene los elementos reales involucrados en la consulta, y no el resultado real de la consulta.
+
+Una de las propiedades importantes de los árboles de expresión es que son inmutables, lo que significa que para modificar un árbol de expresión existente, es necesario construir un nuevo árbol de expresión copiando y modificando la expresión del árbol existente. Cuando se trata de programación, un árbol de expresiones generalmente se construye con expresiones postfix, en las que se lee un símbolo a la vez. Si el símbolo es un operando, se crea un árbol de un nodo y un puntero se inserta en una pila. 
+
+![image](https://user-images.githubusercontent.com/47611671/68309787-925d0f00-0074-11ea-8ddd-e1a3da26bb23.png)
+
