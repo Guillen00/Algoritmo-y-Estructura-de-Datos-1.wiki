@@ -1133,3 +1133,69 @@ Una de las propiedades importantes de los árboles de expresión es que son inmu
 
 ![image](https://user-images.githubusercontent.com/47611671/68309787-925d0f00-0074-11ea-8ddd-e1a3da26bb23.png)
 
+#Grafos
+
+En matemáticas y ciencias de la computación, un grafo​ es un conjunto de objetos llamados vértices o nodos unidos por enlaces llamados aristas o arcos, que permiten representar relaciones binarias entre elementos de un conjunto.2​Son objeto de estudio de la teoría de grafos.
+
+Típicamente, un grafo se representa gráficamente como un conjunto de puntos (vértices o nodos) unidos por líneas (aristas).
+
+Desde un punto de vista práctico, los grafos permiten estudiar las interrelaciones entre unidades que interactúan unas con otras. Por ejemplo, una red de computadoras puede representarse y estudiarse mediante un grafo, en el cual los vértices representan terminales y las aristas representan conexiones (las cuales, a su vez, pueden ser cables o conexiones inalámbricas).
+
+![image](https://user-images.githubusercontent.com/47611671/68482231-b2203e80-01fe-11ea-996d-af3caf3c244e.png)
+
+Un grafo {G}G es un par ordenado {G=(V,E)} {G=(V,E)}, donde:
+
+{V}V es un conjunto de vértices o nodos, y
+{E}E es un conjunto de aristas o arcos, que relacionan estos nodos.
+
+*Grafo no dirigido
+
+Un grafo no dirigido o grafo propiamente dicho es un grafo G=(V,E) donde:
+
+V no esta vacio
+
+Un par no ordenado es un conjunto de la forma {a,b}, de manera que {a,b}={b,a}. Para los grafos, estos conjuntos pertenecen al conjunto potencia de V, denotado P(V), y son de cardinalidad 2.
+
+![image](https://user-images.githubusercontent.com/47611671/68482766-de888a80-01ff-11ea-8fa4-da855c83004f.png)
+
+*Grafo dirigido
+
+Un grafo dirigido o digrafo es un grafo G=(V,E)
+
+Un grafo mixto es aquel que se define con la capacidad de poder contener aristas dirigidas y no dirigidas. Tanto los grafos dirigidos como los no dirigidos son casos particulares de este.
+
+![image](https://user-images.githubusercontent.com/47611671/68482794-ecd6a680-01ff-11ea-82f7-63598de6950f.png)
+
+*Camino en Grafo
+
+Se llama Camino a una secuencia de vértices dentro de un grafo tal que exista una arista entre cada vértice y el siguiente. Se dice que dos vértices están conectados si existe un camino que vaya de uno a otro, de lo contrario estarán desconectados. Dos vértices pueden estar conectados por varios caminos. El número de aristas dentro de un camino es su longitud. Así, los vértices adyacentes están conectados por un camino de longitud 1, y los segundos vecinos por un camino de longitud 2.
+
+*Camino Simple
+
+Un camino es una sucesión de vértices tal que de cada uno de sus vértices existe una arista hacia el vértice sucesor. Un camino simple es aquel que no repite vértices en su recorrido. Dos caminos son ajenos o independientes si no tienen ningún vértice en común excepto el primero y el último.
+
+*Grafo Ciclico
+
+un Grafo ciclo o simplemente ciclo es un grafo que se asemeja a un poligono de n lados. Consiste en un camino cerrado en el que no se repite ningún vértice a excepción del primero que aparece dos veces como principio y fin del camino. Un Grafo ciclo de n vértices se denota Cn. El número de vértices en un grafo Cn es igual al número de aristas, y cada vértice tiene grado par, por lo tanto cada vértice tiene dos aristas incidentes.
+
+![image](https://user-images.githubusercontent.com/47611671/68483669-9b2f1b80-0201-11ea-9e25-09bd97f05e4b.png)
+
+*Grafo Aciclico
+
+Es un grafo dirigido que no tiene ciclos; esto significa que para cada vértice v, no hay un camino directo que empiece y termine en v. Los DAG aparecen en modelos donde no tiene sentido que un vértice tenga un camino directo a él mismo
+
+![image](https://user-images.githubusercontent.com/47611671/68483840-df222080-0201-11ea-81e5-8e73e30278e1.png)
+
+*Matriz de Grafo
+
+![image](https://user-images.githubusercontent.com/47611671/68484024-2a3c3380-0202-11ea-92db-859297e65795.png)
+
+![image](https://user-images.githubusercontent.com/47611671/68484050-3922e600-0202-11ea-8c44-b013538e5875.png)
+
+*Lista de Grafos
+
+![image](https://user-images.githubusercontent.com/47611671/68484112-4dff7980-0202-11ea-91d2-f2bf6014651d.png)
+
+
+![image](https://user-images.githubusercontent.com/47611671/68484132-53f55a80-0202-11ea-9bb9-0b24975f9e40.png)
+
