@@ -1199,3 +1199,26 @@ Es un grafo dirigido que no tiene ciclos; esto significa que para cada vértice 
 
 ![image](https://user-images.githubusercontent.com/47611671/68484132-53f55a80-0202-11ea-9bb9-0b24975f9e40.png)
 
+
+*Recorrido De Profundidad
+
+Un Recorrido en profundidad (en inglés DFS o Depth First Search) es un algoritmo que permite recorrer todos los nodos de un grafo. Es una generalización del recorrido preorden de un árbol.
+
+La estrategia consiste en partir de un vértice determinado v y a partir de alli, cuando se visita un nuevo vértice, explorar cada camino que salga de él. Hasta que no se haya ﬁnalizado de explorar uno de los caminos no se comienza con el siguiente. Un camino deja de explorarse cuando se llega a un vértice ya visitado.
+
+Si existían vértices no alcanzables desde v el recorrido queda incompleto; entonces, se debe seleccionar algún vértice como nuevo vértice de partida, y repetir el proceso.
+
+
+*Recorrido de Amplitud
+
+Recorrido en amplitud es otra forma sistemática de visitar los vértices. Este enfoque se denomina en amplitud porque desde cada vértice v que se visita se busca en forma  tan amplia como sea posible, visitando todos los vértices adyacentes a v. Es una generalización del recorrido por niveles de un árbol.
+
+La estrategia seria partir de algún vértice u, visitar u y, después, visitar cada uno de los vértices adyacentes a u. Hay que repetir el proceso para cada nodo adyacente a u, siguiendo el orden en que fueron visitados.
+
+*El algoritmo de Dijkstra
+
+El algoritmo de Dijkstra, también llamado algoritmo de caminos mínimos, es un algoritmo para la determinación del camino más corto, dado un vértice origen, hacia el resto de los vértices en un grafo que tiene pesos en cada arista.
+La idea subyacente en este algoritmo consiste en ir explorando todos los caminos más cortos que parten del vértice origen y que llevan a todos los demás vértices; cuando se obtiene el camino más corto desde el vértice origen hasta el resto de los vértices que componen el grafo, el algoritmo se detiene. Se trata de una especialización de la búsqueda de costo uniforme y, como tal, no funciona en grafos con aristas de coste negativo (al elegir siempre el nodo con distancia menor, pueden quedar excluidos de la búsqueda nodos que en próximas iteraciones bajarían el costo general del camino al pasar por una arista con costo negativo).
+
+![image](https://user-images.githubusercontent.com/47611671/68485983-d4698a80-0205-11ea-9cdb-07a718040bce.png)
+
