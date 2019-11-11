@@ -62,7 +62,9 @@ ARITMÉTICOS /RELACIONALES /LÓGICOS /UNITARIOS /A NIVEL DE BITS /ASIGNACIÓN /C
 					                            ^=	
 
 Modificadores de acceso
+
     La misma clase/Otra clase del mismo paquete/Subclase de otro paquete/Otra clase de otro paquete
+
 public	    X	        X	                      X	                   X
 protected   X	        X	                      X	         
 default	    X	        X		
@@ -70,7 +72,9 @@ private	    X
 
 
 Lista de tipos de datos primitivos del lenguaje Java
+
 Tipo	Tamaño	Valor mínimo	         Valor máximo
+
 byte	8 bits	-128	                 127
 short	16 bits	-32768	                 32767
 int	32 bits	-2147483648	         2147483647
@@ -80,6 +84,7 @@ double	64 bits	-1.79769313486232e308	 1.79769313486232e308
 char	16 bits	'\u0000'	         '\uffff'
 
 Algunos comandos de Java
+
 •	if
 •	if-else
 •	nested-if
@@ -95,9 +100,11 @@ Un lenguaje que se centra en el sistema gráfico, ayuda a comunicar el sistema c
  
 
 Patrones de Diseño
+
 Los patrones de diseño son unas técnicas para resolver problemas comunes en el desarrollo de software y otros ámbitos referentes al diseño de interacción o interfaces, cada problema es único pero se puede encontrar un patrón común ,además es una solución reutilizable.
   
 Patrón de diseño:
+
 El proceso de creación, es un patrón para crear objetos e instancias.
 Singleton es un patrón de diseño de creación que le permite asegurarse de que una clase tenga solo una instancia, al tiempo que proporciona un punto de acceso global a esta instancia, hace referencia al mismo objeto.
  
@@ -113,6 +120,7 @@ Método de fabrica es un patrón de diseño de creación que proporciona una int
 
 
 Patrones estructurales
+
 Estos patrones explican cómo ensamblar objetos y clases en estructuras más grandes mientras mantienen estas estructuras flexibles y eficientes.
 
 Facade unifica la interfase del sistema y oculta cosas importantes, dejando que la fachada ejecute una función, los clientes que usan la fachada no tienen acceso al subsistema.
