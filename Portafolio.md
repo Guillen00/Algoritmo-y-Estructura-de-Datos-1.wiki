@@ -1231,3 +1231,183 @@ La idea subyacente en este algoritmo consiste en ir explorando todos los caminos
 
 ![image](https://user-images.githubusercontent.com/47611671/68485983-d4698a80-0205-11ea-9cdb-07a718040bce.png)
 
+*Algoritmo de Floyd Warshall
+
+Inicializamos la matriz de solución igual que la matriz de gráfico de entrada como primer paso. Luego, actualizamos la matriz de la solución al considerar todos los vértices como un vértice intermedio. La idea es elegir uno por uno todos los vértices y actualizar todos los caminos más cortos que incluyen el vértice elegido como vértice intermedio en el camino más corto. Cuando elegimos el número de vértice k como vértice intermedio, ya hemos considerado los vértices {0, 1, 2, .. k-1} como vértices intermedios. Para cada par (i, j) de los vértices de origen y destino respectivamente, hay dos casos posibles.
+1) k no es un vértice intermedio en la ruta más corta de i a j. Mantenemos el valor de dist [i] [j] tal como está.
+2) k es un vértice intermedio en la ruta más corta de i a j. Actualizamos el valor de dist [i] [j] como dist [i] [k] + dist [k] [j] si dist [i] [j]> dist [i] [k] + dist [k] [ j]
+
+La siguiente figura muestra la propiedad de subestructura óptima anterior en el problema de ruta más corta de todos los pares.
+
+![image](https://user-images.githubusercontent.com/47611671/68770590-0c991080-05ec-11ea-921c-1bbea5e38e35.png)
+
+*Algoritmo de Floyd
+
+El algoritmo de Floyd es muy similar, pero trabaja con grafos ponderados. Es decir, el valor de la “flecha” que representamos en la matriz puede ser cualquier entero o infinito. Infinito marca que no existe unión entre los nodos. Esta vez, el resultado será una matriz donde estarán representadas las distancias mínimas entre nodos, seleccionando los caminos más convenientes según su ponderación (“peso”). Por ejemplo, si de “A” a “B” hay 36 (km), pero de “A” a “C” hay 2(km) y de “C” a “B” hay 10 (km), el algoritmo nos devolverá finalmente que de “A” a “B” hay 12 (km).
+
+
+Ejemplo
+Hallar el camino mínimo desde el vértice 3 hasta 4 en el grafo con la siguiente matriz de distancias:
+![image](https://user-images.githubusercontent.com/47611671/68771402-909fc800-05ed-11ea-9055-cdd4903907fb.png)
+
+Aplicamos el algoritmo de Floyd-Warshall, y para ello en cada iteración fijamos un vértice intermedio.
+
+1ª Iteración: nodo intermedio = 1
+
+La matriz es simétrica, por lo que solamente hará falta calcular el triángulo superior de las distancias.
+
+d23 = min(d23, d21 + d13) = 8
+
+d24 = min(d24, d21 + d14) = 4
+
+d25 = min(d25, d21 + d15) = 9
+
+d26 = min(d26, d21 + d16) = {\displaystyle \infty }\infty 
+
+d32 = min(d32, d31 + d12) = 8
+
+d34 = min(d34, d31 + d14) = 6
+
+d35 = min(d35, d31 + d15) = 7
+
+d36 = min(d36, d31 + d16) = 1
+
+d45 = min(d45, d41 + d15) = {\displaystyle \infty }\infty 
+
+d46 = min(d46, d41 + d16) = 4
+
+d56 = min(d56, d51 + d16) = {\displaystyle \infty }\infty 
+
+La matriz de distancia después de esta iteración es:
+
+![image](https://user-images.githubusercontent.com/47611671/68771495-be850c80-05ed-11ea-9419-43d14af97f5d.png)
+
+2ª Iteración: nodo intermedio = 2
+
+d13 = min(d13, d12 + d23) = 5
+
+d14 = min(d14, d12 + d24) = 1
+
+d15 = min(d15, d12 + d25) = 12
+
+d16 = min(d16, d12 + d26) = {\displaystyle \infty }\infty 
+
+d34 = min(d34, d32 + d24) = 6
+
+d35 = min(d35, d32 + d25) = 7
+
+d36 = min(d36, d32 + d26) = 1
+
+d45 = min(d45, d42 + d25) = 13
+
+d46 = min(d46, d42 + d26) = 4
+
+d56 = min(d56, d52 + d26) = {\displaystyle \infty }\infty 
+
+La matriz de distancia después de esta iteración es:
+![image](https://user-images.githubusercontent.com/47611671/68771517-ca70ce80-05ed-11ea-867b-4b149339a4b6.png)
+
+3ª Iteración: nodo intermedio = 3
+
+d12 = min(d12, d13 + d32) = 3
+
+d14 = min(d14, d13 + d34) = 1
+
+d15 = min(d15, d13 + d35) = 12
+
+d16 = min(d16, d13 + d36) = 6
+
+d24 = min(d24, d23 + d34) = 4
+
+d25 = min(d25, d23 + d35) = 9
+
+d26 = min(d26, d23 + d36) = 9
+
+d45 = min(d45, d43 + d35) = 13
+
+d46 = min(d46, d43 + d36) = 4
+
+d56 = min(d56, d53 + d36) = 8
+
+La matriz de distancia después de esta iteración es:
+
+![image](https://user-images.githubusercontent.com/47611671/68771619-f7bd7c80-05ed-11ea-87e0-4b074cfff0e8.png)
+4ª Iteración: nodo intermedio = 4
+
+d12 = min(d12, d14 + d42) = 3
+
+d13 = min(d13, d14 + d43) = 5
+
+d15 = min(d15, d14 + d45) = 12
+
+d16 = min(d16, d14 + d46) = 5
+
+d23 = min(d23, d24 + d43) = 8
+
+d25 = min(d25, d24 + d45) = 9
+
+d26 = min(d26, d24 + d46) = 8
+
+d35 = min(d35, d34 + d45) = 7
+
+d36 = min(d36, d34 + d46) = 1
+
+d56 = min(d56, d54 + d46) = 8
+
+La matriz de distancia después de esta iteración es:
+
+
+![image](https://user-images.githubusercontent.com/47611671/68771650-06a42f00-05ee-11ea-8066-b388f81fe19e.png)
+5ª Iteración: nodo intermedio = 5
+
+d12 = min(d12, d15 + d52) = 3
+
+d13 = min(d13, d15 + d53) = 5
+
+d14 = min(d14, d15 + d54) = 1
+
+d16 = min(d16, d15 + d56) = 5
+
+d23 = min(d23, d25 + d53) = 8
+
+d24 = min(d24, d25 + d54) = 4
+
+d26 = min(d26, d25 + d56) = 8
+
+d34 = min(d34, d35 + d54) = 6
+
+d36 = min(d36, d35 + d56) = 1
+
+d46 = min(d46, d45 + d56) = 4
+
+La matriz de distancia después de esta iteración es:
+
+![image](https://user-images.githubusercontent.com/47611671/68771684-1459b480-05ee-11ea-9475-21ad132f8592.png)
+
+6ª Iteración: nodo intermedio = 6
+
+d12 = min(d12, d16 + d62) = 3
+
+d13 = min(d13, d16 + d63) = 5
+
+d14 = min(d14, d16 + d64) = 1
+
+d15 = min(d15, d16 + d65) = 12
+
+d23 = min(d23, d26 + d63) = 8
+
+d24 = min(d24, d26 + d64) = 4
+
+d25 = min(d25, d26 + d65) = 9
+
+d34 = min(d34, d36 + d64) = 5
+
+d35 = min(d35, d36 + d65) = 7
+
+d45 = min(d45, d46 + d65) = 12
+
+La matriz de distancia después de esta iteración es:
+
+![image](https://user-images.githubusercontent.com/47611671/68771709-20457680-05ee-11ea-8e25-bd859f934187.png)
+
+Ya se han hecho todas las iteraciones posibles. Por tanto, el camino mínimo entre 2 vértices cualesquiera del grafo será el obtenido en la matriz final. En este caso, el camino mínimo entre 3 y 4 vale 5.
