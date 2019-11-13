@@ -1332,6 +1332,7 @@ d56 = min(d56, d53 + d36) = 8
 La matriz de distancia después de esta iteración es:
 
 ![image](https://user-images.githubusercontent.com/47611671/68771619-f7bd7c80-05ed-11ea-87e0-4b074cfff0e8.png)
+
 4ª Iteración: nodo intermedio = 4
 
 d12 = min(d12, d14 + d42) = 3
@@ -1358,6 +1359,7 @@ La matriz de distancia después de esta iteración es:
 
 
 ![image](https://user-images.githubusercontent.com/47611671/68771650-06a42f00-05ee-11ea-8066-b388f81fe19e.png)
+
 5ª Iteración: nodo intermedio = 5
 
 d12 = min(d12, d15 + d52) = 3
@@ -1411,3 +1413,13 @@ La matriz de distancia después de esta iteración es:
 ![image](https://user-images.githubusercontent.com/47611671/68771709-20457680-05ee-11ea-8e25-bd859f934187.png)
 
 Ya se han hecho todas las iteraciones posibles. Por tanto, el camino mínimo entre 2 vértices cualesquiera del grafo será el obtenido en la matriz final. En este caso, el camino mínimo entre 3 y 4 vale 5.
+
+*Minimum spanning tree
+
+Un árbol de expansión mínima (MST) o árbol de expansión de peso mínimo es un subconjunto de los bordes de un gráfico conectado, ponderado de borde no dirigido que conecta todos los vértices, sin ningún ciclo y con el mínimo peso total posible. Es decir, es un árbol de expansión cuya suma de pesos de borde es lo más pequeña posible. En términos más generales, cualquier gráfico no dirigido ponderado por el borde (no necesariamente conectado) tiene un bosque de expansión mínima, que es una unión de los árboles de expansión mínima para sus componentes conectados.
+
+Hay bastantes casos de uso para árboles de expansión mínima. Un ejemplo sería una compañía de telecomunicaciones que intenta tender el cable en un nuevo vecindario. Si está obligado a enterrar el cable solo a lo largo de ciertos caminos (por ejemplo, carreteras), entonces habría un gráfico que contiene los puntos (por ejemplo, casas) conectados por esos caminos. Algunos de los caminos pueden ser más caros porque son más largos o requieren que el cable esté enterrado más profundo; estos caminos estarían representados por aristas con pesos mayores. La moneda es una unidad aceptable para el peso del borde: no es necesario que las longitudes del borde obedezcan las reglas normales de la geometría, como la desigualdad del triángulo. Un árbol de expansión para ese gráfico sería un subconjunto de esos caminos que no tienen ciclos pero que aún conectan todas las casas; Puede haber varios árboles de expansión posibles. Un árbol de expansión mínimo sería uno con el costo total más bajo, que representa la ruta menos costosa para tender el cable.
+
+
+![image](https://user-images.githubusercontent.com/47611671/68775742-a2389e00-05f4-11ea-8c04-1b778094cd74.png)
+
