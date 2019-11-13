@@ -1423,3 +1423,31 @@ Hay bastantes casos de uso para árboles de expansión mínima. Un ejemplo serí
 
 ![image](https://user-images.githubusercontent.com/47611671/68775742-a2389e00-05f4-11ea-8c04-1b778094cd74.png)
 
+*Prim's algorithm
+
+Un árbol de expansión mínima (MST) o árbol de expansión de peso mínimo es un subconjunto de los bordes de un gráfico conectado, ponderado de borde no dirigido que conecta todos los vértices, sin ningún ciclo y con el mínimo peso total posible. Es decir, es un árbol de expansión cuya suma de pesos de borde es lo más pequeña posible. En términos más generales, cualquier gráfico no dirigido ponderado por el borde (no necesariamente conectado) tiene un bosque de expansión mínima, que es una unión de los árboles de expansión mínima para sus componentes conectados.
+
+En informática, el algoritmo de Prim (también conocido como Jarník) es un algoritmo codicioso que encuentra un árbol de expansión mínimo para un gráfico ponderado no dirigido. Esto significa que encuentra un subconjunto de los bordes que forma un árbol que incluye todos los vértices, donde se minimiza el peso total de todos los bordes del árbol. El algoritmo funciona construyendo este árbol un vértice a la vez, a partir de un vértice inicial arbitrario, en cada paso agregando la conexión más barata posible del árbol a otro vértice.
+
+El algoritmo puede describirse informalmente como realizando los siguientes pasos:
+
+Inicialice un árbol con un solo vértice, elegido arbitrariamente del gráfico.
+Haga crecer el árbol por un borde: de los bordes que conectan el árbol a los vértices que aún no están en el árbol, encuentre el borde de peso mínimo y transfiéralo al árbol.
+Repita el paso 2 (hasta que todos los vértices estén en el árbol).
+Con más detalle, puede implementarse siguiendo el pseudocódigo siguiente.
+
+Asociar con cada vértice v del gráfico un número C [v] (el costo más barato de una conexión a v) y un borde E [v] (el borde que proporciona esa conexión más barata). Para inicializar estos valores, establezca todos los valores de C [v] en + ∞ (o en cualquier número mayor que el peso máximo del borde) y establezca cada E [v] en un valor de indicador especial que indique que no hay un borde que conecte v con anterioridad vértices
+Inicialice un bosque vacío F y un conjunto Q de vértices que aún no se han incluido en F (inicialmente, todos los vértices).
+Repita los siguientes pasos hasta que Q esté vacío:
+Encuentre y elimine un vértice v de Q que tenga el valor mínimo posible de C [v]
+Agregue v a F y, si E [v] no es el valor especial del indicador, también agregue E [v] a F
+Pase sobre los bordes vw conectando v a otros vértices w. Para cada borde, si w todavía pertenece a Q y vw tiene un peso menor que C [w], realice los siguientes pasos:
+Establezca C [w] al costo de edge vw
+Ajuste E [w] para apuntar al borde vw.
+Devolver F
+Como se describió anteriormente, el vértice inicial para el algoritmo se elegirá arbitrariamente, porque la primera iteración del bucle principal del algoritmo tendrá un conjunto de vértices en Q que tienen pesos iguales, y el algoritmo automáticamente iniciará un nuevo árbol en F cuando completa un árbol de expansión de cada componente conectado del gráfico de entrada. El algoritmo puede modificarse para comenzar con cualquier vértice en particular configurando C [s] para que sea un número menor que los otros valores de C (por ejemplo, cero), y puede modificarse para encontrar un solo árbol de expansión en lugar de un bosque completo (que coincide más estrechamente con la descripción informal) deteniéndose cada vez que se encuentra con otro vértice marcado como que no tiene borde asociado.
+
+Las diferentes variaciones del algoritmo difieren entre sí en la forma en que se implementa el conjunto Q: como una simple lista vinculada o matriz de vértices, o como una estructura de datos de cola de prioridad más complicada. Esta elección conduce a diferencias en la complejidad temporal del algoritmo. En general, una cola prioritaria será más rápida para encontrar el vértice v con un costo mínimo, pero conllevará actualizaciones más costosas cuando cambie el valor de C [w].
+
+![image](https://user-images.githubusercontent.com/47611671/68777669-a9ad7680-05f7-11ea-85a3-0370ab67eafb.png)
+
